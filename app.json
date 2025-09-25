@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "PIB Ponto Chic",
+    "slug": "pib-ponto-chic",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "pibpontochic",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#001e2dff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.pib.chic"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#001e2dff"
+      },
+      "package": "app.pib.chic",
+      "backgroundColor": "#001e2dff"
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#001e2dff"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "8f5dfd2d-1a88-4024-8445-5c312157462a"
+      }
+    }
+  }
+}
